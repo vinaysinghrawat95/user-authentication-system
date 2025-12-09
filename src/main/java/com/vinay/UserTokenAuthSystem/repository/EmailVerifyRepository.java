@@ -1,11 +1,11 @@
 package com.vinay.UserTokenAuthSystem.repository;
 
-import com.vinay.UserTokenAuthSystem.model.Email_Verify;
+import com.vinay.UserTokenAuthSystem.model.EmailVerify;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 @Repository
-public interface EmailVerifyRepository extends JpaRepository<Email_Verify, Integer> {
+public interface EmailVerifyRepository extends JpaRepository<EmailVerify, Integer> {
 
-    Email_Verify findByEmailToken(String emailToken);
+    EmailVerify findByEmailToken(String emailToken);
 }
